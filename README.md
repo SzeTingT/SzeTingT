@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi there, I'm Sze Ting👋
+
+---
+## About me
+
+---
+## I've worked with...
 
 <!--
 **SzeTingT/SzeTingT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
