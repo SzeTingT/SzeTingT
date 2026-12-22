@@ -4,7 +4,7 @@
 
 <p>I'm a Singaporean developer with widespread interests in tech and art! I've touched on many different facets of programming during my journey, and am currently pursuing a deeper proficiency in database systems.</p>
 
-<u>My hobbies include:</u>
+<ins>My hobbies include:</ins>
 
 - Video games
 - Drawing (I've used my art as assets for my projects!)
