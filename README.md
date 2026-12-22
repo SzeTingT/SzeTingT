@@ -1,32 +1,30 @@
 ## Hi there, I'm Sze Ting👋
 
-#### About me
+### About me
 
-<p><sub>I'm a Singaporean developer with widespread interests in tech and art! I've touched on many different facets of programming during my journey, and am currently pursuing a deeper proficiency in database systems.</sub></p>
+<p>I'm a Singaporean developer with widespread interests in tech and art! I've touched on many different facets of programming during my journey, and am currently pursuing a deeper proficiency in database systems.</p>
 
-<sub><u>My hobbies include:</u></sub>
+<u>My hobbies include:</u>
 
-- <sub>Video games</sub>
-- <sub>Drawing (I've used my art as assets for my projects!)</sub>
-- <sub>Learning and experimenting with new tech stacks and concepts</sub>
+- Video games
+- Drawing (I've used my art as assets for my projects!)
+- Learning and experimenting with new tech stacks and concepts
 
 ---
 
-#### I've worked with...
+### I've worked with...
 
-- <sub>Unity Engine</sub>
-- <sub>ReactJS</sub>
-- <sub>Vanilla HTML, CSS, JavaScript</sub>
-- <sub>PostgreSQL, MySQL</sub>
-- <sub>Python, Java, C++</sub>
-- <sub>Android Studio</sub>
-- <sub>Git Bash, GitHub Desktop</sub>
-- <sub>etc.</sub>
+- Unity Engine
+- ReactJS
+- Vanilla HTML, CSS, JavaScript
+- PostgreSQL, MySQL
+- Python, Java, C++
+- Android Studio
+- Git Bash, GitHub Desktop
+- etc.
 
 <p>
-<sub>
 and I'm always open-minded and eager to learn more!
-</sub>
 </p>
 
 ---
